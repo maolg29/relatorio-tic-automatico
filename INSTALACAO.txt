@@ -1,0 +1,135 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║   🚀 GUIA RÁPIDO DE INSTALAÇÃO                               ║
+║   Gerador Automático de Relatórios TIC - SLTECH             ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+📋 CHECKLIST ANTES DE COMEÇAR:
+
+[ ] Python instalado (https://www.python.org/downloads/)
+[ ] Git instalado (https://git-scm.com/download/win)
+[ ] Conta no GitHub (https://github.com)
+[ ] Conta no Railway (https://railway.app)
+
+═══════════════════════════════════════════════════════════════
+
+🔧 PASSO 1: PREPARAR OS ARQUIVOS
+
+1. Extraia este ZIP para uma pasta (ex: Documentos)
+
+2. ⚠️ IMPORTANTE! Coloque seu template PowerPoint em:
+
+   📁 relatorio-tic-automatico/template_pptx/
+
+   Arquivo deve se chamar: Template-Relatorio-Base.pptx
+
+═══════════════════════════════════════════════════════════════
+
+🧪 PASSO 2: TESTAR LOCALMENTE (OPCIONAL)
+
+1. Abra o Prompt de Comando (CMD) na pasta do projeto
+   Dica: Clique na barra de endereço, digite "cmd", Enter
+
+2. Instale as dependências:
+
+   pip install -r requirements.txt
+
+3. Execute a aplicação:
+
+   python app.py
+
+4. Abra no navegador:
+
+   http://localhost:5000
+
+5. Teste com os arquivos CSV de exemplo em "exemplos_csv/"
+
+═══════════════════════════════════════════════════════════════
+
+🌐 PASSO 3: HOSPEDAR NO RAILWAY (GRÁTIS)
+
+▶ Configurar Git:
+
+git init
+git add .
+git commit -m "Primeiro commit"
+
+▶ No GitHub (https://github.com):
+
+- Crie novo repositório: "relatorio-tic-automatico"
+- Deixe PUBLIC
+- NÃO marque "Add README"
+- Copie os comandos de push que aparecerem
+
+Exemplo:
+git remote add origin https://github.com/SEU-USUARIO/relatorio-tic-automatico.git
+git branch -M main
+git push -u origin main
+
+▶ No Railway (https://railway.app):
+
+1. Login com GitHub
+2. New Project → Deploy from GitHub repo
+3. Selecione "relatorio-tic-automatico"
+4. Aguarde deploy (3-5 min)
+5. Settings → Networking → Generate Domain
+6. Copie o link gerado!
+
+Exemplo de link final:
+https://relatorio-tic-production.up.railway.app
+
+═══════════════════════════════════════════════════════════════
+
+📊 FORMATO DOS ARQUIVOS CSV
+
+✓ Salve sempre como "CSV UTF-8" no Excel
+✓ Use EXATAMENTE os nomes de colunas dos exemplos
+✓ Veja exemplos completos na pasta "exemplos_csv/"
+
+Colunas obrigatórias:
+
+- ativos.csv: Localização, Hostname, SO, RAM_GB
+- emails.csv: Total_Emails, Backup_TB, Backup_GB
+- bitdefender.csv: Data, Ameaças_Bloqueadas
+- patches.csv: Patch_Nome, Criticidade, Patches_Aprovados
+- chamados.csv: Mês, Total_Chamados
+- horas.csv: Mês, Total_Horas
+
+═══════════════════════════════════════════════════════════════
+
+❓ PROBLEMAS COMUNS
+
+❌ "Template não encontrado"
+   → Arquivo deve estar em: template_pptx/Template-Relatorio-Base.pptx
+   → Nome EXATO do arquivo
+
+❌ "Python não é reconhecido"
+   → Você esqueceu de marcar "Add to PATH" na instalação
+   → Desinstale e reinstale marcando a opção
+
+❌ Erro ao processar CSV
+   → Salve como CSV UTF-8 no Excel
+   → Verifique os nomes das colunas (compare com exemplos)
+   → Não use ponto-e-vírgula, use vírgula
+
+❌ Aplicação não abre no Railway
+   → Aguarde 5-10 minutos (primeiro deploy demora)
+   → Verifique logs no painel do Railway
+   → Confirme que todos arquivos estão no GitHub
+
+═══════════════════════════════════════════════════════════════
+
+📖 DOCUMENTAÇÃO COMPLETA
+
+Leia o arquivo README.md para instruções detalhadas,
+customizações e troubleshooting avançado.
+
+═══════════════════════════════════════════════════════════════
+
+✨ Sistema desenvolvido com Perplexity AI
+📅 Data: Outubro 2025
+
+Boa sorte com seu projeto! 🚀
+
+═══════════════════════════════════════════════════════════════
